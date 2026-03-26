@@ -1,0 +1,17 @@
+Release signing information
+
+Keystore path:
+android/app/aide-memoire-release.keystore
+
+Alias:
+aide_memoire_release
+
+Store password:
+AideMemoireJS_2026!
+
+Key password:
+AideMemoireJS_2026!
+
+Important:
+- Conserve ce fichier et le keystore en lieu sur.
+- Sans ce keystore, tu ne pourras pas mettre a jour cette application avec la meme signature.
